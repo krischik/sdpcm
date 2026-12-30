@@ -1,6 +1,6 @@
 ############################################################# {{{1 ##########
-#  Copyright © 2026 … 2026 Maxim Reznik	«krischik@users.sourceforge.net»
-#			   Martin Krischik «krischik@users.sourceforge.net»
+#  Copyright © 2026 Maxim Reznik «reznikmm@gmail.com»
+#			        Martin Krischik «krischik@users.sourceforge.net»
 ############################################################# }}}1 ##########
 
 .PHONY: all development release validation pretty doc clean help
