@@ -1,5 +1,5 @@
 ############################################################# {{{1 ##########
-#  Copyright © 2026 … 2026 Maxim Reznik	«krischik@users.sourceforge.net»	
+#  Copyright © 2026 … 2026 Maxim Reznik	«krischik@users.sourceforge.net»
 #			   Martin Krischik «krischik@users.sourceforge.net»
 ############################################################# }}}1 ##########
 
@@ -10,33 +10,33 @@ Project_Name := sdpcm
 all: development development2
 
 development release validation:
-	alr -C sdpcm			build	--$(@)
-	alr -C picowi			build	--$(@)
-	alr -C enet_bcm43362		build	--$(@)
-	alr -C enet_picowi		build	--$(@)
-	alr -C examples/blink		build	--$(@)
-	alr -C examples/emw3165_ping	build	--$(@)
-	alr -C examples/enet_ping	build	--$(@)
+	alr --chdir=sdpcm			build	--$(@)
+	alr --chdir=picowi			build	--$(@)
+	alr --chdir=enet_bcm43362		build	--$(@)
+	alr --chdir=enet_picowi			build	--$(@)
+	alr --chdir=examples/blink		build	--$(@)
+	alr --chdir=examples/emw3165_ping	build	--$(@)
+	alr --chdir=examples/enet_ping		build	--$(@)
 
 development2 release2 validation2:
-	alr -C pico2wi			build	--$(@:%2=%)
-	alr -C enet_pico2wi		build	--$(@:%2=%)
-	alr -C examples/pico2w_blink	build	--$(@:%2=%)
-	alr -C examples/pico2w_ping	build	--$(@:%2=%)
+	alr --chdir=pico2wi			build	--$(@:%2=%)
+	alr --chdir=enet_pico2wi		build	--$(@:%2=%)
+	alr --chdir=examples/pico2w_blink	build	--$(@:%2=%)
+	alr --chdir=examples/pico2w_ping	build	--$(@:%2=%)
 
 update clean:
 	-alr index --update-all
-	alr -C sdpcm			$(@)
-	alr -C picowi			$(@)
-	alr -C pico2wi			$(@)
-	alr -C enet_bcm43362		$(@)
-	alr -C enet_picowi		$(@)
-	alr -C enet_pico2wi		$(@)
-	alr -C examples/blink		$(@)
-	alr -C examples/emw3165_ping	$(@)
-	alr -C examples/enet_ping	$(@)
-	alr -C examples/pico2w_blink	$(@)
-	alr -C examples/pico2w_ping	$(@)
+	alr --chdir=sdpcm			$(@)
+	alr --chdir=picowi			$(@)
+	alr --chdir=pico2wi			$(@)
+	alr --chdir=enet_bcm43362		$(@)
+	alr --chdir=enet_picowi			$(@)
+	alr --chdir=enet_pico2wi		$(@)
+	alr --chdir=examples/blink		$(@)
+	alr --chdir=examples/emw3165_ping	$(@)
+	alr --chdir=examples/enet_ping		$(@)
+	alr --chdir=examples/pico2w_blink	$(@)
+	alr --chdir=examples/pico2w_ping	$(@)
 
 vscode:
 	"open" ${Project_Name}.code-workspace
